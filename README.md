@@ -1,174 +1,66 @@
-<div align="center">
+# Courses Platform
 
-<img src="https://img.shields.io/badge/ByWay-E--Learning%20Platform-4F46E5?style=for-the-badge&logo=bookstack&logoColor=white" alt="ByWay Banner" />
+An e-learning web app built in **React**: browse a catalogue of courses, filter by category, open a course page, read reviews, and take it all the way to checkout.
 
-# 📚 ByWay — E-Learning Platform
+> A team project, built together with [@hassan4366](https://github.com/hassan4366).
 
-**A modern e-learning platform built with React to deliver online courses through an interactive and user-friendly experience.**  
-It enables students to browse courses, watch lessons, and track their progress seamlessly through a clean, simple interface.
+## What you can do
 
-<br/>
+- **Browse** the course catalogue and featured / popular sections
+- **Filter by category** to narrow the list
+- **Open a course** to see the description, instructor, and reviews
+- **Meet the instructors** section with profiles
+- **Add to cart** and go through a **checkout** flow
+- **Sign in / register** screens
+- Responsive layout across the pages
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## Built with
 
-</div>
+- **React 19** (Create React App)
+- **React Router 7** for page routing
+- **Axios** for data fetching
+- **react-use-cart** for cart state
+- **SweetAlert2** for dialogs
+- **react-scroll-to-top**, plus plain CSS modules per section
 
----
+## How the data works
 
-## 🌟 About The Project
+There is no backend. Course data lives in `public/js/data.json` and is fetched with **Axios** once at startup, then shared across the app through a **React Context** (`src/Data/AllData.js`). Swapping that one file for a real API endpoint is the natural next step.
 
-**ByWay** is a practical training project designed to simulate a real-world e-learning platform. The goal was to build a fully functional, responsive course platform that mirrors the experience of popular online learning websites — but built from scratch as a hands-on learning exercise.
-
-> 💡 *This project was created as a practical training exercise to strengthen React & Bootstrap skills — it is a **Frontend-only** project with no backend integration.*
-
----
-
-## ✨ Features
-
-- 🏠 **Home Page** — Landing page with featured courses and categories
-- 📖 **Course Browsing** — Explore and filter available courses
-- 🎬 **Lesson Viewer** — Watch course lessons in a clean layout
-- 📊 **Progress Tracking** — Track learning progress per course
-- 📱 **Fully Responsive** — Works seamlessly on all screen sizes
-- 🎨 **Clean UI** — Simple and modern design using Bootstrap
-
----
-
-## 🛠️ Built With
-
-| Technology | Purpose |
-|---|---|
-| **React.js** | Frontend UI & component architecture |
-| **React Router** | Client-side navigation |
-| **Bootstrap 5** | Responsive layout & styling |
-| **React Bootstrap** | Pre-built Bootstrap components for React |
-| **JavaScript (ES6+)** | Application logic |
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-Make sure you have the following installed:
-
-- [Node.js](https://nodejs.org/) (v16 or higher)
-- npm or yarn
-
-### Installation
+## Run it locally
 
 ```bash
-# 1. Clone the repository
-https://github.com/hassan4366/Courses-platform.git
-
-# 2. Navigate into the project folder
+git clone https://github.com/HassanTantawy-dev/Courses-platform.git
 cd Courses-platform
-
-# 3. Install dependencies
 npm install
-
-# 4. Start the development server
 npm start
 ```
 
-The app will run at `http://localhost:3000` 
+Opens on `http://localhost:3000`.
 
----
+Production build:
 
-## 📁 Project Structure
-
-```
-byway/
-├── public/
-│   └──CSS/
-│   └── JS/
-│   └── Img/
-│   └── Webfonts/              # Images, icons, fonts
-│   └── index.html
-
-├── assets/
-│   └──Image/
-
-├── Src/
-│   └──components/      # Reusable UI components
-│   └──Cart/
-│   └──Category/
-│   └──Checkout/
-│   └──Data/
-│   └──Home/            # Page-level components
-│   └──App.js
-│   └──index.js
-
-├── package-Lock.json
-├── package.json
-└── README.md
+```bash
+npm run build
 ```
 
----
+## Structure
 
-## 📸 Screenshots
+```
+public/js/data.json   course data
+src/App.js            app shell and routes
+src/Home/             hero, categories, courses, instructors, numbers
+src/Category/         category filters and course cards
+src/Deatials/         course detail page and reviews
+src/Cart/             cart contents
+src/Checkout/         checkout and payment screens
+src/Login/            sign in and register
+src/Data/             the Axios context that loads the data
+src/components/       navbar and footer
+```
 
-| Courses Page | Deatils-Course Page |
-|-----------|-------------|
-| ![Home](assets/image/coutt.PNG) | ![Course](assets/image/details.PNG) |
+## Notes
 
-
----
-
-## 🎯 What I Learned
-
-Working on **ByWay** helped me practice and reinforce:
-
-- ✅ Component-based architecture in React
-- ✅ React Router for multi-page navigation
-- ✅ State management with `useState` and `useEffect.`
-- ✅ Responsive design with Bootstrap grid system
-- ✅ Structuring a real-world project from scratch
-- ✅ Clean code organization and folder structure
-
----
-
-## 🔮 Future Improvements
-
-- [ ] Add course search and filter functionality
-- [ ] Implement a real progress tracker with local storage
-- [ ] Add dark mode support
-- [ ] Improve animations and page transitions
-- [ ] Add more pages (Instructor profile, Course details)
-
----
-
-## 🤝 Contributing
-
-This is a personal training project, but feedback and suggestions are always welcome!  
-Feel free to open an issue or submit a pull request.
-
----
-
-## 📄 License
-
-This project is open source and available for contribution.
-
----
-
-##  Live Demo
-
-<a href="https://bywaycourses.netlify.app/">Click Here</a>
-
----
-
-
-## Made by :
-<a href="https://github.com/hassan4366">Hassan Hammam</a>
-
-<a href="https://github.com/HassanTantawy-dev">Hassan Tantawy</a>
-
-<hr/>
-
-**If you found this project helpful, consider giving it a star!** ⭐
-
-</div>
+- This is a front-end project: authentication and payment are UI only.
+- Built as a team effort — the original repository lives under
+  [@hassan4366](https://github.com/hassan4366).
