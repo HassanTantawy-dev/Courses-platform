@@ -39,7 +39,9 @@ let router = createBrowserRouter([
     path: "checkout/:id",
     element: <Allcheck/>
   },
-]);
+], {
+  basename: process.env.PUBLIC_URL || "/",
+});
 
 createRoot(document.getElementById("root")).render(
   
