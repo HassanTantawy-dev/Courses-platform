@@ -32,7 +32,7 @@ function DesignCourses({ search }) {
                     </div>
                     <div className="col-md-3 mt-4">
                         <h4 className="col-md-12 text-dark font-weight-bold mt-2">All Development Courses</h4>
-                        <button className="btn-1"><img src="/img/filter.png" className='mr-2' alt="" />Filter</button>
+                        <button className="btn-1"><img src={process.env.PUBLIC_URL + "/img/filter.png"} className='mr-2' alt="" />Filter</button>
                         <h6 className='font-weight-bold text-dark mt-5'>Rating <i className="fa-solid fa-angle-up" /></h6>
                         <hr />
                         <div className='mb-1'>

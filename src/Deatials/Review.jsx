@@ -79,7 +79,7 @@ function Review() {
           <div className="card p-3 mb-3 shadow-sm">
             <div className="d-flex align-items-start">
               <img
-                src="/img/Ellipse 19.png"
+                src={process.env.PUBLIC_URL + "/img/Ellipse 19.png"}
                 alt="profile"
                 className="rounded-circle me-3"
                 width="50"
@@ -112,7 +112,7 @@ function Review() {
           <div className="card p-3 mb-3 shadow-sm">
             <div className="d-flex align-items-start">
               <img
-                src="/img/Ellipse 19.png"
+                src={process.env.PUBLIC_URL + "/img/Ellipse 19.png"}
                 alt="profile"
                 className="rounded-circle me-3"
                 width="50"
@@ -146,7 +146,7 @@ function Review() {
           <div className="card p-3 mb-3 shadow-sm">
             <div className="d-flex align-items-start">
               <img
-                src="/img/Ellipse 19.png"
+                src={process.env.PUBLIC_URL + "/img/Ellipse 19.png"}
                 alt="profile"
                 className="rounded-circle me-3"
                 width="50"

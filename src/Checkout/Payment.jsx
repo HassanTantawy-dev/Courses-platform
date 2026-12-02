@@ -111,7 +111,7 @@ function Payment() {
                       </div>
 
                       <img
-                        src="/img/visa.png"
+                        src={process.env.PUBLIC_URL + "/img/visa.png"}
                         alt="visa"
                         style={{ height: "25px" }}
                       />
@@ -176,7 +176,7 @@ function Payment() {
                       </div>
 
                       <img
-                        src="/img/peybal.png"
+                        src={process.env.PUBLIC_URL + "/img/peybal.png"}
                         alt="paypal"
                         style={{ height: "25px" }}
                       />

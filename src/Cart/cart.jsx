@@ -11,7 +11,7 @@ function Cart() {
         return (
             <div className="text-center mt-5">
                 <img
-                    src="/img/cart.png"
+                    src={process.env.PUBLIC_URL + "/img/cart.png"}
                     style={{ width: "350px" }}
                     alt="Empty Cart"
                     className="img-fluid mx-auto d-block mt-5"

@@ -72,7 +72,7 @@ function Login() {
                       style={{ color: "#EA4335" }}
                     >
                       <img
-                        src="/img/google.png"
+                        src={process.env.PUBLIC_URL + "/img/google.png"}
                         alt="google"
                         className="mr-2"
                       />
@@ -83,7 +83,7 @@ function Login() {
                       className=" btn-outline-secondary mx-2 px-5"
                     >
                       <img
-                        src="/img/image 1.png"
+                        src={process.env.PUBLIC_URL + "/img/image 1.png"}
                         alt="microsoft"
                         className="mr-2"
                       />
@@ -96,7 +96,7 @@ function Login() {
           </div>
           <div className="col-md-6 p-0">
             <img
-              src="/img/2db5e36f46d740f4e31aba5b5364cdf2ea7d24db.jpg"
+              src={process.env.PUBLIC_URL + "/img/2db5e36f46d740f4e31aba5b5364cdf2ea7d24db.jpg"}
               className="img-fluid w-100 h-100 mt-1"
               style={{ objectFit: "cover" }}
               alt="login visual"

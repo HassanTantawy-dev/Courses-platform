@@ -15,7 +15,7 @@ function Footer() {
               <div className="col-md-4 col-lg-4 col-xl-3 mx-auto mb-4">
                 {/* <!-- Content --> */}
                 <h6 className="text-uppercase fw-bold mb-4">
-                  <img src="/img/64776fb9758b9efdddae0fa8e3523483de7a45b0.png" alt="logo" className="img-fluid w-25" />
+                  <img src={process.env.PUBLIC_URL + "/img/64776fb9758b9efdddae0fa8e3523483de7a45b0.png"} alt="logo" className="img-fluid w-25" />
                 </h6>
                 <p>
                   Empowering learners through accessible and engaging online

@@ -7,7 +7,7 @@ function Signup() {
         <div className="row">
           <div className="col-md-6 p-0">
             <img
-              src="/img/Frame 427319048.png"
+              src={process.env.PUBLIC_URL + "/img/Frame 427319048.png"}
               className="img-fluid w-100 h-100 mt-1"
               style={{ objectFit: "cover" }}
               alt="Signup visual"
@@ -129,7 +129,7 @@ function Signup() {
                       style={{ color: "#EA4335" }}
                     >
                       <img
-                        src="/img/google.png"
+                        src={process.env.PUBLIC_URL + "/img/google.png"}
                         alt="google"
                         className="mr-2"
                       />
@@ -140,7 +140,7 @@ function Signup() {
                       className=" btn-outline-secondary mx-2 px-5 py-3 "
                     >
                       <img
-                        src="/img/image 1.png"
+                        src={process.env.PUBLIC_URL + "/img/image 1.png"}
                         alt="microsoft"
                         className="mr-2"
                       />

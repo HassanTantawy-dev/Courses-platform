@@ -74,7 +74,7 @@ function Content() {
             <h4 className="text-primary">{mentor?.name}</h4>
             <h6 className="text-dark">{mentor?.jobTitle}</h6>
             <img
-              src="/img/Frame 427318979.png"
+              src={process.env.PUBLIC_URL + "/img/Frame 427318979.png"}
               alt="photoinstractor"
               className="my-2"
             />

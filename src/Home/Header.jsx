@@ -12,7 +12,7 @@ function Header() {
                         <button className="btn btn-primary p-3 mb-3">Start your instructor journey</button>
                     </div>
                     <div className="col-md-6">
-                        <img src="/img/confident-teacher-explaining-lesson-pupils 1.png" alt="Welcome" className="img-fluid w-100" />
+                        <img src={process.env.PUBLIC_URL + "/img/confident-teacher-explaining-lesson-pupils 1.png"} alt="Welcome" className="img-fluid w-100" />
                     </div>
                 </div>
             </div>

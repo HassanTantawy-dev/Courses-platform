@@ -14,7 +14,7 @@ function Navbar({ search, setSearch = () => {} }) {
           {/* Navbar brand */}
           <Link className="navbar-brand me-2" to="/">
             <img
-              src="/img/Frame 22.png"
+              src={process.env.PUBLIC_URL + "/img/Frame 22.png"}
               className="w-100"
               alt="logo"
               loading="lazy"

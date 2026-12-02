@@ -20,7 +20,7 @@ function Checkout() {
           </div>
           <div className="col-md-6">
             <img
-              src="/img/3c8a918ba4bc9b83e6326f5da50c08bfbe7e9ea6.png"
+              src={process.env.PUBLIC_URL + "/img/3c8a918ba4bc9b83e6326f5da50c08bfbe7e9ea6.png"}
               alt="Checkout"
               className="img-fluid w-75 ml-5"
             />

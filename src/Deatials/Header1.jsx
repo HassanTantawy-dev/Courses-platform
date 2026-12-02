@@ -37,7 +37,7 @@ function Header1() {
                                     <span className='ms-3 text-muted d-block d-sm-inline mt-2 mt-sm-0'>(651,651 ratings) | 22 Total Hours . 155 Lectures . All levels </span>
                                 </div>
                                 <div className='mt-4'>
-                                    <img src="/img/Ellipse 5.png" alt="" />
+                                    <img src={process.env.PUBLIC_URL + "/img/Ellipse 5.png"} alt="" />
                                     <h6 className='d-inline ms-3'>Created by <span className='text-primary'>{filteredCourse?.mentor}</span></h6>
                                 </div>
                             </div>
@@ -70,7 +70,7 @@ function Header1() {
                                         <hr />
                                         <div className='mt-3 icon'>
                                             <h6 className='text-dark fw-bold'>Share</h6>
-                                            <img src="/img/image 13.png" alt="" className="img-fluid" style={{ maxWidth: "220px" }} />
+                                            <img src={process.env.PUBLIC_URL + "/img/image 13.png"} alt="" className="img-fluid" style={{ maxWidth: "220px" }} />
                                         </div>
                                     </div>
                                 </div>

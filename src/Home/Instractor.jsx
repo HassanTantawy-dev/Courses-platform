@@ -7,7 +7,7 @@ function Instractor() {
         <div className="row">
           <div className="col-md-8 d-flex my-5">
             <div>
-              <img src="/img/Capture.PNG" alt="Instructor"  />
+              <img src={process.env.PUBLIC_URL + "/img/Capture.PNG"} alt="Instructor"  />
             </div>
             <div className="ml-4">
               <h5 className="font-weight-bold  text-dark">
